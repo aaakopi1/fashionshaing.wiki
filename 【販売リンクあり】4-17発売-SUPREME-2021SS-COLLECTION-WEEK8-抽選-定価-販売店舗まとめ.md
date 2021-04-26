@@ -5,4 +5,4 @@ SUPREME(シュプリーム)は1年をSS(春夏)とFW(秋冬)の2シーズンに�
 
 今回の2021春夏コレクション第8弾は、キューバ革命の指導者CHE GUEVARA(チェ・ゲバラ)のイラストが大胆にデザインされたジップアップセーター、エンボスロゴが全面にあしらわれたフーディのほか、Tシャツのラインナップが充実している。<a href="https://www.aaakopi.com/" target="_blank">https://www.aaakopi.com/</a> アメリカのモデル・女優で月刊誌｢PLAYBOY｣でも人気を博したANNA NICOLE SMITH(アンナ・ニコル・スミス)のポートレートTシャツ、伝説のジャズトランペット奏者のMILES DAVIS(マイルス・デイヴィス)が1970年にサンフランシスコのフィルモアウェストで演奏した際のライブ写真がプリントされたTシャツ、現代アーティストDAN COLEN(ダン・コーレン)の作品で煙をあげるキャンドルの静物画があしらわれた半袖Tシャツ、ビーチサイドでバスケットボールをする男のシルエットが描かれたイラストTシャツ、SMコスチュームを着たテディベアのイラストTシャツ、おもちゃの山でブランドネームを描いたグラフィックTシャツ、ブランドロゴから猿の手足が生えたグラフィックTシャツなどが発売予定だ。
 
-<a href="https://snkrdunk.com/articles/10498/">https://snkrdunk.com/articles/10498/で転載</a>
+<a href="https://snkrdunk.com/articles/10498/">https://snkrdunk.com/articles/10498/   で転載</a>
