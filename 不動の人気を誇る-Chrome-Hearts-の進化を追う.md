@@ -9,5 +9,5 @@
 
 あわせて、“GORE-TEX”の実態に迫る特集もお見逃しなく。
 
-<a href="https://hypebeast.com/jp/2020/4/chrome-hearts-video-behind-the-hype">https://hypebeast.com/jp/2020/4/chrome-hearts-video-behind-the-hypeで転載</a>
+<a href="https://hypebeast.com/jp/2020/4/chrome-hearts-video-behind-the-hype">https://hypebeast.com/jp/2020/4/chrome-hearts-video-behind-the-hype     で転載</a>
 
