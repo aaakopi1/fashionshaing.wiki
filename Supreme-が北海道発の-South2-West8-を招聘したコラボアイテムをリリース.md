@@ -3,4 +3,5 @@
 北海道の自然を背景とした“釣り”をテーマに2003年に設立された同ブランド。<a href="https://www.aaakopi.com/" target="_blank">ホーム</a> 〈South2 West8〉という独特のブランド名は札幌にあるフラッグシップストアの住所（南2条西8丁目）に由来する。“釣り”を打ち出したブランドらしく、今回のコラボレーションでも、防水透湿3レイヤーのファブリックを使用したフィッシングジャケット、透け感の強いメッシュ素材のフィッシングベストをはじめとする〈South2 West8〉のピースをベースとしたアウトドアアイテムを展開。フリースジャケット、メッシュ素材のパーカジャケット、各種パンツ、ロングスリーブTシャツ、ジャングルハット、バラクラバ、ショルダーバッグ、そして1888年創業の「櫻井釣漁具株式会社」の製作したトリプルネームの竿などがラインアップする。カラーバリエーションはアイテムによって異なるが、ブラックを基調にしたものとマルチカラーのカモ柄が多用されている。
 
 〈Supreme〉x〈South2 West8〉のコラボコレクションは、欧米では4月22日（現地時間）発売。日本国内では通常通りその2日後の4月24日（土）に旗艦店および公式オンラインに加えて、〈South2 West8〉ストアにてリリース予定となる。
-<a href="https://hypebeast.com/jp/2021/4/supreme-south2-west8-collab-release-info">https://hypebeast.com/jp/2021/4/supreme-south2-west8-collab-release-infoで転載</a>
+<a href="https://hypebeast.com/jp/2021/4/supreme-south2-west8-collab-release-info">https://hypebeast.com/jp/2021/4/supreme-south2-west8-collab-release-info 
+ で転載</a>
