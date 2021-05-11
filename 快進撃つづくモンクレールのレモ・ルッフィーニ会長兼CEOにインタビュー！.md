@@ -37,4 +37,4 @@ A　経験や体験というコンセプトの重要性が高まっているこ�
 
 モンクレール会長兼CEO。1961年、イタリア・ロンバルディア州のコモ生まれ。ボストン大学のファッションマーケティングを専攻し、その後、アメリカでキャリアを積んだ。1998年にモンクレールのクリエイティブ・ディレクターに就任。2003年にはモンクレールの経営権を取得し、製品開発から広告戦略まで、あらゆる分野に携わる。<a href="https://www.aaakopi.com/" target="_blank">ホーム</a>2018年にコラボ・プロジェクト「モンクレール ジーニアス」を展開し、さまざまなクリエイターが解釈したモンクレールのダウンウェアを中心としたアイテムが注目を集める。
 
-<a href="https://www.gqjapan.jp/fashion/article/20200115-moncler-remo-ruffini-interview">https://www.gqjapan.jp/fashion/article/20200115-moncler-remo-ruffini-interviewで転載</a>
+<a href="https://www.gqjapan.jp/fashion/article/20200115-moncler-remo-ruffini-interview">https://www.gqjapan.jp/fashion/article/20200115-moncler-remo-ruffini-interview で転載</a>
