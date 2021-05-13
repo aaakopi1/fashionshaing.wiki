@@ -1,0 +1,4 @@
+グロー・イン・ザ・ダーク仕様のフーディなど、近年シルバージュエリー以外のアイテムのリリースが目立つ〈Chrome Hearts（<a href="https://www.aaakopi.com/brand-5-c0.html" target="_blank">クロムハーツコピーネックレス</a>）〉から、オンラインストア限定の新作フーディが登場。
+
+これまでリリースされてきたプルオーバーやジップアップフーディと同様に、同ブランドのシグネチャーモチーフを胸元やバックにプリントし、“WWW.CHROMEHERATS.COM”のテキストを右袖に配置<a href="https://www.aaakopi.com" target="_blank">ホーム</a> 。その他、ポケットに添えられたブラックの“CH”レザーパッチ、左袖のバックに配された鮮やかなレッドの文字 “U.S.A”、シルバーのハトメがさり気ないアクセントとなっている。価格は495ドル。残念ながら本稿執筆時点でソールドアウトとなってしまっているが、リストックの可能性もあるので、気になる方は〈Chrome Hearts〉の公式オンラインストアをこまめにチェックしておこう。
+<a href="https://hypebeast.com/jp/2021/2/chrome-hearts-red-black-hoodie-online-release">https://hypebeast.com/jp/2021/2/chrome-hearts-red-black-hoodie-online-releaseで転載</a>
